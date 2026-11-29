@@ -30,26 +30,26 @@ i {
 /* Style pour l'intro pleine page */
 
 #intro {
-width: 100vw;
-    height: 100vh;   /* repli pour les anciens navigateurs */
-    height: 100dvh;  /* tient compte des barres d'adresse mobiles */
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  width: 100vw;
+  height: 100vh;   /* repli pour les anciens navigateurs */
+  height: 100dvh;  /* tient compte des barres d'adresse mobiles */
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 /* Style général de la navigation en lecture */
 
 #navigation {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 55px;
-    background-color: #131313;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  background-color: #131313;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 nav {

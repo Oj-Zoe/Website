@@ -1,8 +1,7 @@
 header {
-    position: absolute;
     display: block;
     top: 1%;
-    right: 3%;
+    width: 100%;
 }
 
 header h1 {
@@ -12,10 +11,39 @@ header h1 {
     font-style: normal;
     font-size: clamp(3rem, 6vw, 4rem);
     color: #000;
+    text-align: left;
+    display: inline-block;
+    padding-right: 3%;
     /* background: linear-gradient(to right, #000, #FF00C3);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent; */
+}
+
+#grey {
+    color: #717171;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+#menu {
+    display: block;
+    text-align: left;
+    height: 30px;
+    padding-left: 3%;
+    padding-top: 6%;
+}
+
+#menu h2 {
+    font-family: 'Hanken-Bold', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-size: clamp(3rem, 6vw, 4rem);
+    color: #000;
+    display: inline-block;
 }
 
 main {

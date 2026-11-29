@@ -1,0 +1,111 @@
+
+.merriweather-<uniquifier> {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+
+header {
+    display: block;
+    top: 1%;
+    width: 100%;
+}
+
+header h1 {
+    font-family: 'Hanken-Bold', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-size: clamp(3rem, 6vw, 4rem);
+    color: #000;
+    text-align: left;
+    display: inline-block;
+    padding-right: 3%;
+    /* background: linear-gradient(to right, #000, #FF00C3);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent; */
+}
+
+#grey {
+    color: #717171;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+#menu {
+    display: block;
+    text-align: left;
+    padding-left: 3%;
+    padding-top: 6%;
+}
+
+#menu h2 {
+    font-family: 'Hanken-Bold', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-size: clamp(3rem, 6vw, 4rem);
+    color: #000;
+    display: inline-block;
+}
+
+h3 {
+    font-family: "Merriweather", serif;
+    font-weight: bold;
+    line-height: 1.8;
+    font-weight: thin;
+    font-optical-sizing: auto;
+    font-weight: thin;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: clamp(1rem, 1.7vw, 1.2rem);
+    color: black;
+    padding-bottom: 3%;
+}
+
+.poem {
+    display: block;
+    width: 80%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.poem p {
+    font-family: "Merriweather", serif;
+    line-height: 1.8;
+    font-weight: thin;
+    font-optical-sizing: auto;
+    font-weight: thin;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    font-size: clamp(1rem, 1.7vw, 1.2rem);
+    color: black;
+}
+
+
+footer {
+    width: 100%;
+    padding-left: 10%;
+    padding-top: 100px;
+}
+
+footer {
+    font-family: 'Hanken-Regular', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+    font-size: clamp(0.6rem, 1.5vw, 1rem);
+    color: #717171;
+    display: block;
+}
